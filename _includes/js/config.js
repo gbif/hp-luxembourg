@@ -182,7 +182,8 @@ var siteConfig = {
     "highlightedFilters": [
       "q",
       "taxonKey",
-      "administrativeArea",
+      "gadmGid",
+      "geometry",      
       "year",
       // "verbatimScientificName",
       "publishingOrg",
