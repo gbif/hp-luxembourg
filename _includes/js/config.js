@@ -46,8 +46,8 @@ var siteConfig = {
     "LITERATURE"
   ],
   "dataHeader": {
-    "enableApiPopup": false,
-    "enableInfoPopup": false
+    "enableApiPopup": true,
+    "enableInfoPopup": true
   },
   "theme": {
     "primary": themeStyle.colors.primary,
@@ -180,8 +180,10 @@ var siteConfig = {
       ]
     },
     "highlightedFilters": [
-      // "taxonKey",
       "q",
+      "taxonKey",
+      "administrativeArea",
+      "year",
       // "verbatimScientificName",
       "publishingOrg",
       "datasetKey",
@@ -189,8 +191,7 @@ var siteConfig = {
       // "catalogNumber",
       // "recordedBy",
       // "identifiedBy",
-      "datasetName",
-      "administrativeArea"
+      "datasetName"
     ],
     "excludedFilters": [
       "networkKey",
